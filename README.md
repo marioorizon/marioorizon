@@ -23,17 +23,19 @@ Ao longo da minha trajetória também atuei fortemente com Quality Assurance, do
 
 <p>
 
+<div align="center">
+
 <table>
   <tr>
-    <td>
-      <img 
+    <td align="center">
+      <img
         alt="GitHub Stats"
         height="170em"
         src="https://github-readme-stats-sooty-ten-88.vercel.app/api?username=marioorizon&show_icons=true&theme=tokyonight&include_all_commits=true"
       />
     </td>
-    <td>
-      <img 
+    <td align="center">
+      <img
         alt="Top Langs"
         height="170em"
         src="https://github-readme-stats-sooty-ten-88.vercel.app/api/top-langs/?username=marioorizon&layout=compact&custom_title=Tecnologias&langs_count=7&theme=tokyonight&v=2"
@@ -41,6 +43,8 @@ Ao longo da minha trajetória também atuei fortemente com Quality Assurance, do
     </td>
   </tr>
 </table>
+
+</div>
 
 </p>
 
