@@ -1,16 +1,25 @@
 <h1 align="center">Mário Orizon</h1>
 
-<h3 align="center">🔍 Analista de Suporte Sr. | Product Owner</h3>
+<h3 align="center">🔍  Product Owner | Product Operations | QA | Business Analysis</h3>
 
 <p align="center">
-  Entusiasta da qualidade de software, automação de testes e boas práticas de desenvolvimento.
-  Atualmente focado em construir uma base sólida em testes manuais e automatizados para garantir
-  entregas com mais confiança e menos bugs afim de entender de ponta a ponta toda a jornada de um produto de sucesso. 
+Product Owner com experiência em produtos digitais, levantamento de requisitos, descoberta, documentação funcional, validação de entregas, testes de software e automações.
+  
+Ao longo da minha trajetória também atuei fortemente com Quality Assurance, documentando casos de teste, validando regras de negócio, automatizando testes e garantindo a qualidade das entregas.
 </p>
 
 ---
 
-### 📊 Estatísticas GitHub
+### 📊 Áreas de Atuação
+✔ Product Ownership
+✔ Product Discovery
+✔ Product Delivery
+✔ Business Analysis
+✔ Agile
+✔ Quality Assurance
+✔ Test Automation
+✔ API Testing
+✔ Process Automation
 
 <p>
  
