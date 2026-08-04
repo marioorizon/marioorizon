@@ -44,7 +44,7 @@ Ao longo da minha trajetória também atuei fortemente com Quality Assurance, do
 
 </p>
 
-### 🛠️ Ferramentas & Tecnologias de QA
+### 🛠️ Ferramentas & Tecnologias
 
 <p align="center">
   <!-- Testes & Qualidade -->
