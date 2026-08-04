@@ -23,26 +23,17 @@ Ao longo da minha trajetória também atuei fortemente com Quality Assurance, do
 
 <p>
 
+## 📊 Estatísticas do GitHub
+
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center">
-      <img
-        alt="GitHub Stats"
-        height="170em"
-        src="https://github-readme-stats-sooty-ten-88.vercel.app/api?username=marioorizon&show_icons=true&theme=tokyonight&include_all_commits=true"
-      />
-    </td>
-    <td align="center">
-      <img
-        alt="Top Langs"
-        height="170em"
-        src="https://github-readme-stats-sooty-ten-88.vercel.app/api/top-langs/?username=marioorizon&layout=compact&custom_title=Tecnologias&langs_count=7&theme=tokyonight&v=2"
-      />
-    </td>
-  </tr>
-</table>
+<img height="170" src="https://github-readme-stats-sooty-ten-88.vercel.app/api?username=marioorizon&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://streak-stats.demolab.com?user=marioorizon&theme=tokyonight&hide_border=true"/>
+
+<br><br>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=marioorizon&theme=tokyo-night&hide_border=true"/>
 
 </div>
 
