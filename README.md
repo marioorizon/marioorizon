@@ -1,9 +1,8 @@
 <h1 align="center">Mário Orizon</h1>
 
-<h3 align="center">🔍 Analista de Suporte Sr. | Em transição para Qualidade de Software</h3>
+<h3 align="center">🔍 Analista de Suporte Sr. | Product Owner</h3>
 
 <p align="center">
-  Analista de Suporte Sr e Product Owner.
   Entusiasta da qualidade de software, automação de testes e boas práticas de desenvolvimento.
   Atualmente focado em construir uma base sólida em testes manuais e automatizados para garantir
   entregas com mais confiança e menos bugs afim de entender de ponta a ponta toda a jornada de um produto de sucesso. 
