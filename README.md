@@ -28,7 +28,7 @@ Ao longo da minha trajetória também atuei fortemente com Quality Assurance, do
     <td>
       <img 
         alt="GitHub Stats"
-        height="160em"
+        height="170em"
         src="https://github-readme-stats-sooty-ten-88.vercel.app/api?username=marioorizon&show_icons=true&theme=tokyonight&include_all_commits=true"
       />
     </td>
