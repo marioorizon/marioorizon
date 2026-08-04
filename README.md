@@ -36,7 +36,7 @@ Ao longo da minha trajetória também atuei fortemente com Quality Assurance, do
       <img 
         alt="Top Langs"
         height="160em"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=marioorizon&layout=compact&custom_title=Tecnologias&langs_count=7&theme=tokyonight"
+        src="https://github-readme-stats-sooty-ten-88.vercel.app/api/top-langs/?username=marioorizon&layout=compact&custom_title=Tecnologias&langs_count=7&theme=tokyonight"
       />
     </td>
   </tr>
