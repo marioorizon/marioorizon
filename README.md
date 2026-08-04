@@ -4,7 +4,7 @@
 
 <p align="center">
 Product Owner com experiência em produtos digitais, levantamento de requisitos, descoberta, documentação funcional, validação de entregas, testes de software e automações.
-  
+
 Ao longo da minha trajetória também atuei fortemente com Quality Assurance, documentando casos de teste, validando regras de negócio, automatizando testes e garantindo a qualidade das entregas.
 </p>
 
@@ -22,7 +22,7 @@ Ao longo da minha trajetória também atuei fortemente com Quality Assurance, do
 ✔ Process Automation
 
 <p>
- 
+
 <table>
   <tr>
     <td>
@@ -52,42 +52,44 @@ Ao longo da minha trajetória também atuei fortemente com Quality Assurance, do
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
+  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" />
   <!-- Linguagens -->
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <!-- Gestão & Versionamento -->
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
   <!-- Extras -->
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
 
----
-
-### 🎯 Foco de Estudos Atual
-
-```
-✅ Testes Manuais (Casos de Teste, Cenários, Planos de Teste)
-✅ Fundamentos de QA (ISTQB CTFL)
-🔄 Automação com Cypress / Playwright
-🔄 Testes de API com Postman & REST Assured
-⏳ CI/CD com GitHub Actions
-⏳ Performance Testing com k6 / JMeter
-```
 
 ---
 
-### 📂 Projetos em Destaque
+### 🎯 Competências
 
-| Projeto | Descrição | Tecnologias |
-|---------|-----------|-------------|
-| [🔗 qa-portfolio](https://github.com/marioorizon/qa-portfolio) | Repositório central com cases, documentação e evidências de testes | Markdown, Miro |
-| [🔗 cypress-tests](https://github.com/marioorizon/cypress-tests) | Automação de testes E2E para aplicações web | Cypress, JavaScript |
-| [🔗 api-testing](https://github.com/marioorizon/api-testing) | Coleções e scripts de testes de API REST | Postman, Newman |
-| [🔗 test-cases-docs](https://github.com/marioorizon/test-cases-docs) | Documentação de casos de teste, planos e relatórios de bugs | Markdown, Gherkin |
+Testes manuais (casos de teste, cenários, planos de teste)
+Fundamentos de QA
+Automação com Cypress e Playwright
+Testes de API com Postman
+CI/CD com GitHub Actions
+Testes de performance com k6
+
+---
+
+### 📂 Portfólio de Produto & QA
+
+| Repositório | Descrição | Destaques |
+|---|---|---|
+| [🔗 product-case-studies](https://github.com/marioorizon/product-case-studies) | Estudos de caso completos de 5 produtos reais (PO/QA): estoque de ativos de TI, plataforma de crédito, WhatsApp omnichannel, Sales Agent IA e sistema de investimentos | PRD, requisitos, backlog, user stories, fluxos AS IS/TO BE, métricas |
+| [🔗 qa-portfolio](https://github.com/marioorizon/qa-portfolio) | Repositório central de QA: planos de teste, casos de teste, bugs, automação e performance | Cypress, Playwright, Postman, k6, SQL, CI/CD |
+| [🔗 agile-artifacts](https://github.com/marioorizon/agile-artifacts) | Artefatos ágeis de condução de produto | Product Vision, Canvas, Story Mapping, RICE/WSJF/ICE, Sprint Planning |
+| [🔗 product-documentation](https://github.com/marioorizon/product-documentation) | Documentação formal de produto | PRD, BRD, RFC, jornadas, diagramas de arquitetura |
+| [🔗 business-analysis](https://github.com/marioorizon/business-analysis) | Artefatos de análise de negócio | BPMN, Gap Analysis, SWOT, SIPOC, Matriz RACI |
 
 ---
 
@@ -99,18 +101,16 @@ Ao longo da minha trajetória também atuei fortemente com Quality Assurance, do
   <img src="https://img.shields.io/badge/Teste%20de%20API-informational?style=flat-square&color=orange" />
   <img src="https://img.shields.io/badge/Teste%20Funcional-informational?style=flat-square&color=purple" />
   <img src="https://img.shields.io/badge/Teste%20de%20Regressão-informational?style=flat-square&color=red" />
+  <img src="https://img.shields.io/badge/Teste%20de%20Performance-informational?style=flat-square&color=blueviolet" />
   <img src="https://img.shields.io/badge/BDD%20%2F%20Gherkin-informational?style=flat-square&color=yellowgreen" />
 </p>
 
 ---
 
-### 🌱 Formação & Certificações
+### 💼 Trajetória
 
-- 📚 **"[The Complete 2026 Software Testing Bootcamp](https://www.udemy.com/share/101r4S3@1rIh2qxlh2z6fQddppjok-_VQOO1SE0a4ADa3bUSmVWb2mJxBXSqHUEHFxsHUfD0Fg==/)"** — em andamento
-- 🗿 **Mentora de QA: "[Sofia Foresto](https://www.linkedin.com/in/sofia-foresto-848987353/?locale=pt_BR)"** — Eterno aluno 
-- 📜 **ISTQB CTFL** — em estudo
-- 🎓 **(UoPeople), Pasadena, Califórnia. Bacharelado em Ciência da Computação (BSC) - EAD** — Previsão de conclusão: 2029
-- 💼 **Analista de Suporte Sênior** — Grupo Stefanini 
+- **Analista de Suporte Sênior** — Grupo Stefanini
+- Mentoria de QA com **[Sofia Foresto](https://www.linkedin.com/in/sofia-foresto-848987353/?locale=pt_BR)**
 
 ---
 
