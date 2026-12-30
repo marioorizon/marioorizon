@@ -19,9 +19,9 @@ When nobody knows how many devices exist or who has them, I build the process to
 
 | Project | What it is | My role |
 |---|---|---|
-| [IT asset management system](https://github.com/marioorizon/product-case-studies/tree/main/projeto-01-sistema-gestao-estoque) | Web system with registration, transfers, disposals and QR codes, replacing paper control | Product Owner, QA and developer |
-| [Credit platform](https://github.com/marioorizon/product-case-studies/tree/main/projeto-02-plataforma-credito) | One application that checks several credit products | Product Owner and QA |
-| [WhatsApp contracting bot](https://github.com/marioorizon/product-case-studies/tree/main/projeto-03-whatsapp-omnichannel) | Customers contract a credit product in WhatsApp, without a human agent | Product Owner and QA |
+| [IT asset management system](https://github.com/marioorizon/product-case-studies/tree/main/product-case-studies/projeto-01-sistema-gestao-estoque) | Web system with registration, transfers, disposals and QR codes, replacing paper control | Product Owner, QA and developer |
+| [Credit platform](https://github.com/marioorizon/product-case-studies/tree/main/product-case-studies/projeto-02-plataforma-credito) | One application that checks several credit products | Product Owner and QA |
+| [WhatsApp contracting bot](https://github.com/marioorizon/product-case-studies/tree/main/product-case-studies/projeto-03-whatsapp-omnichannel) | Customers contract a credit product in WhatsApp, without a human agent | Product Owner and QA |
 
 The case studies are written in Portuguese. Company names and confidential data were left out.
 
