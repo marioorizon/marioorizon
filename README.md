@@ -139,12 +139,9 @@ Tenho perfil analítico e forte proximidade com equipes técnicas, utilizando co
 ---
 🎓 Formação
 
-Bachelor of Science in Computer Science (BSc)
-UoPeople
-Expected Graduation: 2029
-
-ISTQB CTFL
-In Progress
+Análise e Desenvolvimento de Sistemas (em andamento)
+IPOG, Goiânia
+Previsão de conclusão: dezembro de 2028
 
 QA Mentorship **(https://www.linkedin.com/in/sofia-foresto-848987353/?locale=pt_BR)**
 Sofia Foresto
